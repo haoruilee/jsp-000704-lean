@@ -24,7 +24,7 @@ sources:
   authors:
   - D. Price
   - GPT-5.2 Pro
-  type: preprint
+  type: paper
   location: 'https://www.overleaf.com/read/svgbjzpxxppv#4eea7e'
   relationship: formalizes
   note: Affirmative resolution (2026) cited in FormalConjectures/ErdosProblems/851.lean.
