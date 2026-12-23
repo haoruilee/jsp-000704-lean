@@ -1,0 +1,57 @@
+version: v0.4
+project:
+  name: 'JSP-000704: Powers of Two Plus Almost-Primes Have Density Arbitrarily Close to 1 (Erdős #851)'
+  description: 'Self-contained, pure-Mathlib Lean 4 formalization of Erdős Problem #851 (JSP-000704):
+    for every ε ∈ (0, 1), there exists r ∈ ℕ such that the lower natural density of integers of the
+    form 2^k + n with at most r distinct prime factors dividing n is at least 1 - ε. Proved via
+    elementary Mertens estimates, an explicit Romanoff multiplicative-order tail cutoff, a unified
+    block Brun sieve, CRT residue counting, Cauchy–Schwarz, and dyadic strong induction.'
+  authors:
+  - haoruilee
+  responsible_maintainers:
+  - haoruilee
+  license: Apache-2.0
+classification:
+  arxiv:
+  - math.NT
+  msc2020:
+  - 11B13
+  - 11N35
+  - 11N36
+  - 68V20
+sources:
+- title: 'Erdős problem 851'
+  authors:
+  - D. Price
+  - GPT-5.2 Pro
+  type: preprint
+  location: 'https://www.overleaf.com/read/svgbjzpxxppv#4eea7e'
+  relationship: formalizes
+  note: Affirmative resolution (2026) cited in FormalConjectures/ErdosProblems/851.lean.
+- title: 'Über einige Sätze der additiven Zahlentheorie'
+  authors:
+  - N. P. Romanoff
+  type: paper
+  location: 'https://doi.org/10.1007/BF01449161'
+  relationship: background
+  note: Math. Ann. 109 (1934), 668–678; multiplicative-order bound used in Romanoff tail cutoff.
+status:
+  scope: 'Complete unconditional pure-Mathlib proof of Erdos851.erdos_851 and the unfolded pure-Mathlib statement JSP000704Audit.ambient_erdos_851_pure_mathlib.'
+  toolchain: leanprover/lean4:v4.36.0
+  target_theorems:
+  - Erdos851.erdos_851
+  - JSP000704Audit.ambient_erdos_851_pure_mathlib
+  - JSP000704Palomar.ambient_erdos_851_pure_mathlib
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms:
+  - propext
+  - Classical.choice
+  - Quot.sound
+automation:
+  methods:
+  - method: agent
+    framework: AI coding agents under human direction and independent verification
+    prompting_notes: 'Directed, reviewed, and verified by @haoruilee; clean-room pure-Mathlib v4.36.0 proof with zero sorry, zero custom axioms, and zero native_decide.'
+review:
+  status: 'Pre-submission verification in progress; independent maintainer review pending.'

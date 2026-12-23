@@ -1,0 +1,28 @@
+name = "jsp-000704-lean"
+version = "1.0.0"
+defaultTargets = ["JSP000704"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+maxSynthPendingDepth = 3
+warn.sorry = true
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+
+[[lean_lib]]
+name = "JSP000704"
+
+[[lean_lib]]
+name = "verification"
+globs = ["verification.*"]
+
+[[lean_lib]]
+name = "Challenge"
+
+[[lean_lib]]
+name = "Solution"
